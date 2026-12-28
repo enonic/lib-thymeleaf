@@ -19,7 +19,7 @@ repositories {
 dependencies {
     compileOnly xplibs.api.core
     compileOnly xplibs.api.portal
-    implementation 'org.thymeleaf:thymeleaf:3.1.7.RELEASE'
+    implementation 'org.thymeleaf:thymeleaf:3.1.8.RELEASE'
 
     testRuntimeOnly "com.fasterxml.jackson.core:jackson-databind:2.23.1"
     testImplementation platform( libs.junit.bom )
